@@ -1,7 +1,7 @@
 * ### JSON-bestand als CMS met ReactJS
  Het gebruik van een JSON-bestand als CMS met ReactJS biedt dus flexibiliteit, eenvoudig gegevensbeheer, snelle laadtijden en bevordert de samenwerking tussen ontwikkelaars en contentmakers. Het is een handige benadering om de inhoud van je website of applicatie te beheren en te presenteren.
 ![Screenshot 2023-06-07 232933](https://github.com/Yasser-Slaymen/livey-home-testing-live/assets/90189815/8fc79025-f685-4f98-aba4-4b9e08442c73)
-* ### de Slick-bibliotheek
+* ### De Slick-bibliotheek
 Het gebruik van de Slick-bibliotheek in ReactJS is een populaire keuze om een slider te maken voor het weergeven van carrousels, diavoorstellingen en andere geanimeerde inhoud. Hier zijn enkele punten om over te praten bij het gebruik van de Slick-bibliotheek in ReactJS:
 
 Installatie en configuratie: Om Slick in een ReactJS-project te gebruiken, moet je de bibliotheek installeren via npm of Yarn. Vervolgens kun je de Slick-component importeren in je project en de gewenste configuratie-opties doorgeven, zoals de weergave van meerdere slides, autoplay, navigatieknoppen en animaties.

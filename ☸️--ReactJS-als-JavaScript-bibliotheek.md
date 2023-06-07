@@ -1,6 +1,6 @@
 ## Het gebruik van ReactJS als JavaScript-bibliotheek voor het bouwen van webapplicaties biedt verschillende voordelen en heeft ook enkele nadelen. Hier zijn enkele van de belangrijkste punten:
 
-### Voordelen van het gebruik van ReactJS:
+* ### Voordelen van het gebruik van ReactJS:
 
 Componentgebaseerde architectuur: ReactJS maakt gebruik van een componentgebaseerde aanpak, waarbij de UI wordt opgebouwd uit herbruikbare componenten. Dit maakt de ontwikkeling van complexe interfaces eenvoudiger en bevordert de modulariteit en herbruikbaarheid van code.
 
@@ -10,7 +10,7 @@ Gemeenschaps- en toolondersteuning: ReactJS heeft een grote en actieve gemeensch
 
 React Native: ReactJS heeft een zusje genaamd React Native, waarmee ontwikkelaars native mobiele applicaties kunnen bouwen met behulp van JavaScript. Hierdoor kunnen ontwikkelaars dezelfde codebase gebruiken voor zowel web- als mobiele apps, wat tijd en moeite bespaart.
 
-### Nadelen van het gebruik van ReactJS:
+* ### Nadelen van het gebruik van ReactJS:
 
 Leercurve: Hoewel ReactJS een krachtige tool is, kan het enige tijd kosten om de concepten en best practices te begrijpen als je nieuw bent met ReactJS. Het vereist ook kennis van JavaScript en HTML.
 

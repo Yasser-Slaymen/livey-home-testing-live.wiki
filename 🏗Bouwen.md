@@ -1,7 +1,7 @@
-* ### JSON-bestand als CMS met ReactJS
+1. ### JSON-bestand als CMS met ReactJS
  Het gebruik van een JSON-bestand als CMS met ReactJS biedt dus flexibiliteit, eenvoudig gegevensbeheer, snelle laadtijden en bevordert de samenwerking tussen ontwikkelaars en contentmakers. Het is een handige benadering om de inhoud van je website of applicatie te beheren en te presenteren.
 ![Screenshot 2023-06-07 232933](https://github.com/Yasser-Slaymen/livey-home-testing-live/assets/90189815/8fc79025-f685-4f98-aba4-4b9e08442c73)
-* ### De Slick-bibliotheek
+2.  ### De Slick-bibliotheek
 Het gebruik van de Slick-bibliotheek in ReactJS is een populaire keuze om een slider te maken voor het weergeven van carrousels, diavoorstellingen en andere geanimeerde inhoud. Hier zijn enkele punten om over te praten bij het gebruik van de Slick-bibliotheek in ReactJS:
 
 Installatie en configuratie: Om Slick in een ReactJS-project te gebruiken, moet je de bibliotheek installeren via npm of Yarn. Vervolgens kun je de Slick-component importeren in je project en de gewenste configuratie-opties doorgeven, zoals de weergave van meerdere slides, autoplay, navigatieknoppen en animaties.
@@ -132,3 +132,25 @@ export default function SlickSlider() {
 }
 
 ```
+* ### De code uitleggen:
+Dit codefragment is een React-component die de react-slick-bibliotheek gebruikt om een schuifbalk/carrousel te maken. Hier is een beschrijving van de code:
+
+De eerste regels importeren de benodigde afhankelijkheden en stijlen voor de schuifbalkcomponent. Slider wordt geïmporteerd vanuit het react-slick-pakket, en CSS-bestanden voor de schuifbalk en het thema worden ook geïmporteerd.
+
+De DataType-interface definieert de structuur van de gegevens die worden gebruikt om de schuifbalk in te vullen. Het bevat een optionele id en componentName, evenals een array genaamd slickTrack die objecten bevat met eigenschappen zoals title, label, link en img.
+
+De variabele dataItem krijgt de waarde van dataHome[2], wat waarschijnlijk een specifiek item uit de dataHome-array vertegenwoordigt.
+
+De SlickSlider-component wordt gedefinieerd als een functionele component. Binnen de component is er een settings-object dat het gedrag van de schuifbalk configureert, zoals het inschakelen van puntjes voor navigatie, het instellen van oneindig scrollen op false en het definiëren van de animatiesnelheid.
+
+Het responsiveSettings-array bevat breakpoints en de bijbehorende instellingen voor verschillende schermgroottes. Elk object in de array specificeert het aantal weer te geven en te scrollen slides bij elke breakpoint.
+
+De component rendert vervolgens een sectie-element met een class-naam styles.SlickContainar, gevolgd door een paragraaf-element dat dataItem.componentName weergeeft.
+
+De Slider-component van react-slick wordt gebruikt om de daadwerkelijke schuifbalk te renderen. Het wordt voorzien van het settings-object, een className voor stijldoeleinden en het responsiveSettings-array om verschillende breakpoints te hanteren.
+
+Binnen de Slider-component is er een mapping van dataItem.slickTrack om individuele dia's weer te geven. Elke dia vertegenwoordigt een sectie met een anker-tag (a) met een link, een afbeelding en een lijst-item (li) met titel- en labelinhoud.
+
+Ten slotte retourneert de SlickSlider-component de weergegeven sectie met de schuifbalkcomponent en de inhoud ervan.
+
+Over het algemeen maakt deze component een responsieve schuifbalk/carrousel met behulp van react-slick, vult deze met gegevens uit dataItem.slickTrack en past verschillende instellingen en breakpoints toe voor verschillende schermgroottes.

@@ -11,4 +11,4 @@
 * ### [🎨 ReactJS](https://github.com/Yasser-Slaymen/livey-home-testing-live/wiki/%E2%98%B8%EF%B8%8F--ReactJS-als-JavaScript-bibliotheek)
 
 * ### [🎨Slick-library](https://github.com/Yasser-Slaymen/livey-home-testing-live/wiki/Slick-library)
-* ### [Onderzoek](https://github.com/Yasser-Slaymen/livey-home-testing-live/wiki/%F0%9F%8F%97Onderzoek-naar-WordPress-als-CMS-in-ReactJS)
+* ### [🧑‍💻 Onderzoek](https://github.com/Yasser-Slaymen/livey-home-testing-live/wiki/%F0%9F%8F%97Onderzoek-naar-WordPress-als-CMS-in-ReactJS)
